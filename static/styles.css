@@ -1,0 +1,103 @@
+:root { 
+    --card: #0f172a; 
+    --muted: #111827; 
+    --ring: #1f2937; 
+  }
+  
+  body { 
+    font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; 
+  }
+  
+  .glass { 
+    backdrop-filter: blur(10px); 
+    background: rgba(255,255,255,0.04); 
+  }
+  
+  .btn { 
+    border-radius: 1rem; 
+    padding: .8rem 1.1rem; 
+    font-weight: 600; 
+  }
+  
+  .btn-primary { 
+    background: linear-gradient(135deg, #7c3aed, #06b6d4); 
+    color: white; 
+  }
+  
+  .btn-secondary { 
+    background: linear-gradient(135deg, #10b981, #06b6d4); 
+    color: white; 
+  }
+  
+  .btn-ghost { 
+    background: rgba(255,255,255,.06); 
+    color: white; 
+    border: 1px solid rgba(255,255,255,.08); 
+  }
+  
+  .card { 
+    border-radius: 1.25rem; 
+    background: var(--card); 
+    border: 1px solid rgba(255,255,255,.06); 
+  }
+  
+  .shadow-soft { 
+    box-shadow: 0 10px 30px rgba(0,0,0,.25); 
+  }
+  
+  .spin-shadow { 
+    filter: drop-shadow(0 8px 24px rgba(124,58,237,.35)); 
+  }
+  
+  .ticker { 
+    letter-spacing: .04em; 
+  }
+  
+  .avatar-option {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+    border: 3px solid transparent;
+    transition: all 0.3s ease;
+  }
+  
+  .avatar-option:hover {
+    transform: scale(1.1);
+  }
+  
+  .avatar-option.selected {
+    border-color: #7c3aed;
+    box-shadow: 0 0 20px rgba(124, 58, 237, 0.5);
+  }
+  
+  .player-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .odds-avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .login-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, rgba(15,23,42,0.95) 0%, rgba(2,6,23,0.95) 100%);
+    backdrop-filter: blur(20px);
+  }
+  
+  .promo-success {
+    animation: pulse 2s ease-in-out;
+  }
+  
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+  }

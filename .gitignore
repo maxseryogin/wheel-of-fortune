@@ -1,0 +1,11 @@
+# Создайте файл .gitignore
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore
+echo "*.pyo" >> .gitignore
+echo "*.pyd" >> .gitignore
+echo ".Python" >> .gitignore
+echo "env/" >> .gitignore
+echo "venv/" >> .gitignore
+echo ".env" >> .gitignore
+echo ".venv" >> .gitignore
+echo "app.db" >> .gitignore  # чтобы не коммитить базу данных
